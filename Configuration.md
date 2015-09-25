@@ -24,3 +24,18 @@ path : `./config.json`
 |API_DOC_PATH         | Directory Path include markdown API document files. |
 |API_DOC_INDEX_PATH   | JSON format have Markdown file list.|
 |COPYRIGHT            | copy right string   |
+
+
+### Document Configuration(index.json)
+ 
+path : ./document/index.json
+```json
+{
+    "ORDER":
+    [
+        "Introduction.md",
+        "Signup.md",
+        "Signin.md"
+    ]
+}
+```
