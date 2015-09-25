@@ -1,6 +1,6 @@
 ##Getting Started##
 
 - [Install Plate](https://github.com/Plate-Project/plate/wiki/Install-Plate)
-- Configuration 
+- [Configuration](https://github.com/Plate-Project/plate/wiki/Configuration)
 
 
