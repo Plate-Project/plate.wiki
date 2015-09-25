@@ -1,4 +1,4 @@
-### config.json(configuration file)
+### Global Configuration(config.json)
 
 path : `./config.json`
 ```json
