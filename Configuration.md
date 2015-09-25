@@ -35,7 +35,16 @@ path : ./document/index.json
     [
         "Introduction.md",
         "Signup.md",
-        "Signin.md"
+        "Signin.md", 
+        "Notice.md"
     ]
 }
 ```
+
+TOC(Table of content) appears as written order. 
+
+![plate](https://farm1.staticflickr.com/597/21701121331_01a93bcce4.jpg)
+
+*If <code>index.json</code> path is not equal API document file(*.md) path, must write file path.*
+
+
