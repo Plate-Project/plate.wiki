@@ -5,7 +5,24 @@
 ### Prerequisites
  
  - **requirements.txt** have all libraries for running plate
+
+```
+Flask==0.10.1
+Jinja2==2.7.2
+Markdown==2.6.2
+Pygments==1.6
+Werkzeug==0.9.4
+tornado==3.2.2
+watchdog==0.8.1
+beautifulsoup4==4.3.2
+```
+
+``` 
+pip install -r requirements.txt
+```
+
  - If you install using `install.py`, automatically install all librarys. 
+
 
 ### QuickStart 
 
