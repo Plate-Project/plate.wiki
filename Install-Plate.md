@@ -21,15 +21,15 @@ beautifulsoup4==4.3.2
 pip install -r requirements.txt
 ```
 
- - If you install using `install.py`, automatically install all librarys. 
+ - If you install using `install.py`, automatically install all libraries. 
 
 
-### QuickStart 
+### Quick Start 
 
  1. Clone plate to your hard drive with `git clone https://github.com/Plate-Project/plate.git`
  2. `cd plate`
  4. Install your API document webpagse using `install.py`. 
- 5. Start the server: `python slate.py`
+ 5. Start the server: `python plate.py`
 
     ```shell
     > git clone https://github.com/Plate-Project/plate.git
@@ -42,8 +42,8 @@ pip install -r requirements.txt
     Typing API document name :<Typing your project>
     what is API document name? is "<yout project>"
     
-    Rename plate to  "<yout project>" ...
+    Rename plate to  "<your project>" ...
     Complete. Enjoy developing.
     
-    > cd ../<yout project>
+    > cd ../<your project>
     > python plate.py
