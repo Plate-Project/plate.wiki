@@ -18,8 +18,7 @@ path : `./config.json`
 |PORT                 | Server Port  |
 |TITLE                | <head><title>Title String</title></head>|
 |LOGO_IMG             | Image path, Display at left top      |
-|LOGO_TITLE           | Logo Title, Display at left top
-If you set **LOGO_IMG**, do not display LOGO_TITLE|
+|LOGO_TITLE           | Logo Title, Display at left top<br/> If you set **LOGO_IMG**, do not display LOGO_TITLE|
 |SEARCH_ON            | true or false, if true available searching |
 |SUPPORT_LANG         | List Type, Programming Language to display example tabs|
 |API_DOC_PATH         | Directory Path include markdown API document files. |
