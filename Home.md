@@ -5,7 +5,7 @@
 
 
 ##Table of Contents##
-- 
+- Logo and Title
 - Multilingual Search 
 
 
