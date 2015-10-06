@@ -5,7 +5,7 @@
 
 
 ##Table of Contents##
-- Logo and Title
+- [Logo and Title](https://github.com/Plate-Project/plate/wiki/Logo-and-Title)
 - Multilingual Search 
 
 
