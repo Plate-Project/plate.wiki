@@ -29,7 +29,7 @@ path : `./config.json`
 |API_DOC_INDEX_PATH   | JSON format have Markdown file list.|
 |COPYRIGHT            | copy right string   |
 |STATIC               | Making Static HTML Section   |
-|  DIR                | Directory Path for saving static html.  |
+|&nbsp;DIR                | Directory Path for saving static html.  |
 |  HTML               | Static html file name.   |
 
 
