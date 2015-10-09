@@ -29,8 +29,8 @@ path : `./config.json`
 |API_DOC_INDEX_PATH   | JSON format have Markdown file list.|
 |COPYRIGHT            | copy right string   |
 |STATIC               | Making Static HTML Section   |
-|&nbsp;DIR                | Directory Path for saving static html.  |
-|  HTML               | Static html file name.   |
+|&nbsp;&nbsp;DIR      | Directory Path for saving static html.  |
+|&nbsp;&nbsp;HTML     | Static html file name.   |
 
 
 ### Document Configuration(index.json)
