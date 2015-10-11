@@ -1,0 +1,14 @@
+###Convert markdown to Static HTML###
+
+By default, Plate show API Document written markdown format on web using python-flask. If use converting mode, you can make static html and then use by uploading another server or github.io or local computer. To make static html, must set <code>DIR</code>, <code>HTML</code> at <code>STATIC</code> in ***config.json***.
+
+```json
+{
+    "STATIC" : {
+        "DIR" : "./plate_static",
+        "HTML" : "index.html"
+    }
+}
+```
+
+After settings, use <code>-m convert</code>, converting markdown to specific html file at specific directory.
