@@ -11,6 +11,7 @@ path : `./config.json`
     "API_DOC_PATH"       : "./document",
     "API_DOC_INDEX_PATH" : "index.json",
     "COPYRIGHT"          : "© 2014 plate", 
+    "FAVICON"            : "favicon.ico", 
     "STATIC" : {
         "DIR" : "./plate_static",
         "HTML" : "index.html"
@@ -28,6 +29,7 @@ path : `./config.json`
 |API_DOC_PATH         | Directory Path include markdown API document files. |
 |API_DOC_INDEX_PATH   | JSON format have Markdown file list.|
 |COPYRIGHT            | copy right string   |
+|FAVICON              | favicon file name in <code>/static/images</code>  |
 |STATIC               | Making Static HTML Section   |
 |&nbsp;&nbsp;DIR      | Directory Path for saving static html.  |
 |&nbsp;&nbsp;HTML     | Static html file name.   |
