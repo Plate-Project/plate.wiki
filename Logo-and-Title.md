@@ -1,4 +1,3 @@
-###Logo and title###
 
 You can select the logo image or title text. **not BOTH**.
 
