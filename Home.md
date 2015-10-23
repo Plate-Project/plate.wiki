@@ -13,3 +13,6 @@
 - [Convert Markdown to Static HTML](https://github.com/Plate-Project/plate/wiki/Convert-markdown-to-Static-HTML)
 - [Use postman collection json](https://github.com/Plate-Project/plate/wiki/Use-postman-collection-json)
 
+##Internal##
+- Internal Structure
+- Realtime monitorgin API Document
