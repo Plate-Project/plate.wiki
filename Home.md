@@ -14,5 +14,5 @@
 - [Use postman collection json](https://github.com/Plate-Project/plate/wiki/Use-postman-collection-json)
 
 ##Internal##
-- Internal Structure
-- Realtime monitorgin API Document
+- [Internal Structure](https://github.com/Plate-Project/plate/wiki/Internal Structure)
+- [Realtime monitoring API Document](https://github.com/Plate-Project/plate/wiki/Realtime-monitoring-API-Document)
